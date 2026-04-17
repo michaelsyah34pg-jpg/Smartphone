@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Smartphone", "Smartphone\Smartphone.csproj", "{F3AF876B-4060-4D18-96EC-947B0759FAD7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F3AF876B-4060-4D18-96EC-947B0759FAD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3AF876B-4060-4D18-96EC-947B0759FAD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3AF876B-4060-4D18-96EC-947B0759FAD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3AF876B-4060-4D18-96EC-947B0759FAD7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD4F3F19-FA84-4F18-A52B-237CE6383843}
+	EndGlobalSection
+EndGlobal
